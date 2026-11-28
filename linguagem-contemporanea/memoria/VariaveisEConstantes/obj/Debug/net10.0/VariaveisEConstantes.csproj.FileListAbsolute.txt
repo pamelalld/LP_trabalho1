@@ -1,0 +1,15 @@
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.GeneratedMSBuildEditorConfig.editorconfig
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.AssemblyInfoInputs.cache
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.AssemblyInfo.cs
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.csproj.CoreCompileInputs.cache
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.sourcelink.json
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/bin/Debug/net10.0/VariaveisEConstantes
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/bin/Debug/net10.0/VariaveisEConstantes.deps.json
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/bin/Debug/net10.0/VariaveisEConstantes.runtimeconfig.json
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/bin/Debug/net10.0/VariaveisEConstantes.dll
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/bin/Debug/net10.0/VariaveisEConstantes.pdb
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.dll
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/refint/VariaveisEConstantes.dll
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.pdb
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/VariaveisEConstantes.genruntimeconfig.cache
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/VariaveisEConstantes/obj/Debug/net10.0/ref/VariaveisEConstantes.dll

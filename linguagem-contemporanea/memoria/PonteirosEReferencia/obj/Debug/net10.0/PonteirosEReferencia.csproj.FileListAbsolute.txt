@@ -1,0 +1,15 @@
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/bin/Debug/net10.0/PonteirosEReferencia
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/bin/Debug/net10.0/PonteirosEReferencia.deps.json
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/bin/Debug/net10.0/PonteirosEReferencia.runtimeconfig.json
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/bin/Debug/net10.0/PonteirosEReferencia.dll
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/bin/Debug/net10.0/PonteirosEReferencia.pdb
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.GeneratedMSBuildEditorConfig.editorconfig
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.AssemblyInfoInputs.cache
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.AssemblyInfo.cs
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.csproj.CoreCompileInputs.cache
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.sourcelink.json
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.dll
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/refint/PonteirosEReferencia.dll
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.pdb
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/PonteirosEReferencia.genruntimeconfig.cache
+/home/erickvinicius/Área de trabalho/LP_trabalho1/linguagem-contemporanea/memoria/PonteirosEReferencia/obj/Debug/net10.0/ref/PonteirosEReferencia.dll

@@ -1,0 +1,4 @@
+﻿GerenciamentoDeMemoria.ExecutarGerenciamentoHeap();
+GerenciamentoDeMemoria.ExecutarGerenciamentoStack();
+GerenciamentoDeMemoria.ExecutarGerenciamentoGarbageColector();
+GerenciamentoDeMemoria.ExecutarAlocacaoManual();

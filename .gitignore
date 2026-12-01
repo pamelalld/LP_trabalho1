@@ -1,0 +1,42 @@
+# .NET / C# - diretórios e arquivos gerados na compilação
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+
+# Binários, símbolos de depuração e artefatos de compilação .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.deps.json
+*.runtimeconfig.json
+*.sourcelink.json
+project.assets.json
+project.lock.json
+project.fragment.lock.json
+*.nuget.dgspec.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# Lua - bytecode compilado (luac)
+luac.out
+*.luac
+
+# Outros artefatos genéricos de compilação
+*.o
+*.out
+*.so
+*.dylib
+*.a
+*.lib

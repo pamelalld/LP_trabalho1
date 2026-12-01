@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GerenciamentoDeMemoria")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33983cbff6e85cb6ff7a8b1c80d0c1fad971e034")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b94572812209c41ec18f9ad0a8d20423e581543e")]
 [assembly: System.Reflection.AssemblyProductAttribute("GerenciamentoDeMemoria")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GerenciamentoDeMemoria")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

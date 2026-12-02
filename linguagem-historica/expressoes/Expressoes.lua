@@ -80,9 +80,11 @@ print(b)
 print("Expressões Condicionais em Lua:")
 --Lua não tem um operador ternário nativo equivalente ao ? : de C#.
 local idade = 20
-
 local resultado = idade >= 18 and "Maior de idade" or "Menor de idade"
 
+local resultado = false and "Sim" or "Não"
+
+print(resultado)
 print(resultado)
 
 print("Expressões Bit a Bit em Lua:")
@@ -94,7 +96,7 @@ print(a & b)
 print(a | b)
 print(a ~ b)
 print(~a)
-print(a << 1)
+print(a << 1)A
 print(a >> 1)
 
 print("Expressões de Concatenacao em Lua:")

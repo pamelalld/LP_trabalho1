@@ -96,7 +96,7 @@ print(a & b)
 print(a | b)
 print(a ~ b)
 print(~a)
-print(a << 1)A
+print(a << 1)
 print(a >> 1)
 
 print("Expressões de Concatenacao em Lua:")

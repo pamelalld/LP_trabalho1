@@ -1,0 +1,10 @@
+Comandos.ExecutaDeclaracaoEAtribuicao();
+Comandos.ExecutaCondicionais();
+Comandos.ExecutaRepeticoes();
+Comandos.ExecutaInterrupcoes();
+Comandos.ExecutaDesvios();
+Comandos.ExecutaBlocos();
+Comandos.ExecutaChamadasDeFuncoes();
+Comandos.ExecutaRetorno();
+Comandos.ExecutaComandosEspecificos();
+Comandos.ExecutaExpressoesXComandos();

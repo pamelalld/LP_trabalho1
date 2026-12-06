@@ -83,6 +83,12 @@ class Expressoes
         texto ??= "C# 14";
 
         Console.WriteLine(texto);
+
+        // Atribuicao multipla usando tuplas (equivalente ao "a, b = b, a" de Lua)
+        int a = 10, b = 20;
+        (a, b) = (b, a);
+        Console.WriteLine(a);
+        Console.WriteLine(b);
     }
 
     public static void ExecutaExpressoesCondicionais(){
@@ -134,5 +140,42 @@ class Expressoes
 
         Console.WriteLine(resultado1);
         Console.WriteLine(resultado2);
+    }
+
+    public static void ExecutaPrecedenciaECoercao(){
+        Console.WriteLine("Precedencia, divisao inteira e coercao em C#:");
+        Console.WriteLine(10 + 2 * 3);   // 16
+        Console.WriteLine((10 + 2) * 3); // 36
+
+        // Divisao inteira em C# trunca em direcao a zero
+        Console.WriteLine(Math.Pow(2, 3)); // C# nao possui operador nativo ^ para exponenciacao
+
+        // Coercao em concatenacao x operacao numerica
+        Console.WriteLine("10" + 5);    
+        Console.WriteLine(10 + 2.5);   
+    }
+
+    public static void ExecutaExpressoesVsComandos(){
+        Console.WriteLine("Expressoes x Comandos em C#:");
+
+        // Atribuicao pode produzir valor em expressoes no C#
+        int x;
+        int y = (x = 10) + 5;
+        Console.WriteLine($"x = {x}, y = {y}");
+
+        int c, d;
+        c = d = 20;
+        Console.WriteLine($"c = {c}, d = {d}");
+
+        // Switch expression: forma condicional moderna de C# que produz valor
+        int idade = 20;
+        string classificacao = idade switch
+        {
+            >= 18 => "Maior de idade",
+            _ => "Menor de idade"
+        };
+        Console.WriteLine(classificacao);
+
+        // Ja blocos { } e comandos "if" tradicionais nao produzem valor diretamente.
     }
 }

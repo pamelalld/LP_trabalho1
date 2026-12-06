@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PonteirosEReferencia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f91382cbf5afbc163e8217b334238b233be2bf8b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+97155a2f8a4e47f8c3719af365ba8a5da3d8a9b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("PonteirosEReferencia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PonteirosEReferencia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

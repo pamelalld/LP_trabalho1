@@ -80,10 +80,17 @@ print(b)
 print("Expressões Condicionais em Lua:")
 --Lua não tem um operador ternário nativo equivalente ao ? : de C#.
 local idade = 20
-
 local resultado = idade >= 18 and "Maior de idade" or "Menor de idade"
 
+local resultado = false and "Sim" or "Não"
+
 print(resultado)
+print(resultado)
+
+-- Armadilha: se o valor verdadeiro for false ou nil, o padrao "and ... or" falha
+local condicao = true
+local resultadoArmadilha = condicao and false or "Fallback"
+print(resultadoArmadilha) -- imprime "Fallback" em vez de false
 
 print("Expressões Bit a Bit em Lua:")
 
@@ -123,3 +130,31 @@ local resultado2 = true or verificar()
 
 print(resultado1)
 print(resultado2)
+
+print("Precedencia, associatividade e coercao em Lua:")
+print(10 + 2 * 3)   -- 16 multiplicacao tem maior precedencia
+print((10 + 2) * 3) -- 36
+print(2 ^ 3 ^ 2)    -- 512 exponenciacao associa a direita 2 ^ (3 ^ 2)
+print("10" + 5)     -- 15 coercao implicita de string numerica em operacao aritmetica
+print(10 .. 5)      -- "105" operador .. converte numeros para string na concatenacao
+
+print("Multiplos retornos em expressoes:")
+local function doisValores()
+    return 10, 20
+end
+
+local x, y = doisValores() -- ultima posicao preserva todos os retornos
+print(x, y)
+
+local soma = doisValores() + 1 -- no meio de uma expressao, ajusta para apenas 1 valor (10 + 1)
+print(soma)
+
+local primeiro, segundo = doisValores(), 99 -- nao e o ultimo da lista: ajusta para 1 valor (10, 99)
+print(primeiro, segundo)
+
+print("Expressoes x Comandos em Lua:")
+-- Em Lua, atribuicoes, blocos "do ... end" e condicionais "if ... then ... end" sao comandos
+-- e nao produzem valor diretamente:
+-- local z = (x = 5) -- erro de sintaxe
+-- local w = if true then 1 else 2 end -- erro de sintaxe
+-- Para produzir valores condicionalmente em expressoes, usa-se "and / or" ou chamadas de funcao.

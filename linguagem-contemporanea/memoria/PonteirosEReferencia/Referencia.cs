@@ -10,16 +10,17 @@ class Pessoa
 class Referencia
 {
     //metodos auxiliares
-    static void AplicarBonus(ref int valor){ //metedo aplica bonus dentro do escopo de executar referencia2 apenas para exemplo
-        valor += 50;
+    static void AplicarBonus(ref int valor){ 
+        valor += 50; // valor = valor + 50, como passamos por ref, o valor original é alterado
     }
 
     static void MostrarNumero(in int numero){
-        Console.WriteLine($"Número recebido: {numero}"); // numero = 20 não pode modificar um parâmetro in
+        Console.WriteLine($"Número recebido: {numero}"); 
+        // numero = 20 não pode modificar um parâmetro in
     }
 
     static void ObterNumero(out int numero){
-        numero = 20;
+        numero = 20; // precisa atribuir um valor a uma variável out antes de sair do método
     }
 
     //metodos exemplos
@@ -60,6 +61,19 @@ class Referencia
         Console.WriteLine($"Valor recebido: {valorOut}");
         
         }
+
+    public static void ExecutarTipoValor(){
+        //====================================
+        //comparacao: tipos de valor (int, struct) fazem copia do dado, diferente de classes
+        Console.WriteLine("Exemplo de copia em tipo de valor:");
+
+        int a = 10;
+        int b = a;
+        b = 20;
+
+        Console.WriteLine(a); // continua 10
+        Console.WriteLine(b); // agora e 20
+    }
         
     }
 

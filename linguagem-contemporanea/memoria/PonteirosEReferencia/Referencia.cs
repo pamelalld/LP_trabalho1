@@ -61,6 +61,19 @@ class Referencia
         Console.WriteLine($"Valor recebido: {valorOut}");
         
         }
+
+    public static void ExecutarTipoValor(){
+        //====================================
+        //comparacao: tipos de valor (int, struct) fazem copia do dado, diferente de classes
+        Console.WriteLine("Exemplo de copia em tipo de valor:");
+
+        int a = 10;
+        int b = a;
+        b = 20;
+
+        Console.WriteLine(a); // continua 10
+        Console.WriteLine(b); // agora e 20
+    }
         
     }
 

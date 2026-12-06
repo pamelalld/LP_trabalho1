@@ -38,16 +38,53 @@ class GerenciamentoDeMemoria
 
     }
 
+    class RecursoSimulado : IDisposable
+    {
+        public string Nome { get; }
+
+        public RecursoSimulado(string nome){
+            Nome = nome;
+            Console.WriteLine($"Recurso aberto: {Nome}");
+        }
+
+        public void Dispose(){
+            Console.WriteLine($"Recurso liberado deterministicamente (Dispose): {Nome}");
+        }
+    }
+
+    static WeakReference<Pessoa> CriarPessoaTemporaria(){
+        return new WeakReference<Pessoa>(new Pessoa());
+    }
+
     public static void ExecutarGerenciamentoGarbageColector(){
         //Esse exemplo desmonstra o garbage collector do C#
         Console.WriteLine("Gerenciamento de memória em C# com Garbage Collector:");
-        Pessoa pessoa = new Pessoa();//aqui alocamos memoria para o objeto Pessoa
+        Pessoa? pessoa = new Pessoa();//aqui alocamos memoria para o objeto Pessoa
 
         Console.WriteLine(pessoa.Nome);//aqui usamos o objeto Pessoa
 
         pessoa = null; //damos o valor null para a referencia do objeto Pessoa, assim o Garbage Collector vai liberar a memoria alocada para o objeto Pessoa
 
-        Console.WriteLine("Referência removida.");//não é visivel em prints mas o Garbage Collector vai liberar a memoria alocada para o objeto Pessoa
+        Console.WriteLine("Referência removida.");
+
+        // Demonstracao observavel com WeakReference e coleta forcada
+        WeakReference<Pessoa> referenciaFraca = CriarPessoaTemporaria();
+        Console.WriteLine($"Objeto vivo antes da coleta? {referenciaFraca.TryGetTarget(out _)}");
+
+        GC.Collect();
+        GC.WaitForPendingFinalizers();
+
+        Console.WriteLine($"Objeto vivo depois da coleta? {referenciaFraca.TryGetTarget(out _)}");
+    }
+
+    // Liberacao deterministica de recursos externos com IDisposable e using
+    public static void ExecutarLiberacaoDeterministica(){
+        Console.WriteLine("Gerenciamento de recursos externos em C# (IDisposable + using):");
+
+        using (RecursoSimulado recurso = new RecursoSimulado("ArquivoSimulado"))
+        {
+            Console.WriteLine($"Usando recurso: {recurso.Nome}");
+        } // Dispose() e chamado automaticamente ao sair do bloco using
     }
 
     //Gerenciamento de Memoria Manual

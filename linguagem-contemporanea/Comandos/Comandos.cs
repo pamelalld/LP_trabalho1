@@ -122,6 +122,10 @@ class Comandos
             numeroDoWhile++;
         }
         while (numeroDoWhile <= 5);
+
+        // Diferente do repeat-until de Lua, uma variavel declarada dentro do bloco do while
+        // nao e visivel na condicao while (  ):
+        // do { int temp = 1; } while (temp < 1); // erro de compilacao
     }
 
     // 4. Comandos de interrupção
@@ -279,5 +283,26 @@ class Comandos
         yield return 10;
         yield return 20;
         yield return 30;
+    }
+
+    //Expressões x Comandos
+    public static void ExecutaExpressoesXComandos()
+    {
+        Console.WriteLine("\n=== Expressões x Comandos ===");
+
+        // Atribuicao produzindo valor dentro de outra expressao
+        int a;
+        int b = (a = 10) + 5;
+        Console.WriteLine($"a = {a}, b = {b}");
+
+        // Comando "if" tradicional e blocos {  } nao produzem valor diretamente
+        // para produzir valor condicionalmente, usa operador ternario ou switch expression:
+        int idade = 20;
+        string faixa = idade switch
+        {
+            >= 18 => "Maior de idade",
+            _ => "Menor de idade"
+        };
+        Console.WriteLine(faixa);
     }
 }

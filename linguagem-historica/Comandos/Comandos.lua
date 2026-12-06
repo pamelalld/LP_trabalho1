@@ -199,3 +199,41 @@ end
 local a, b, c = CalcularMultiplos()
 
 print(a, b, c)
+
+print("\n=== Escopo no repeat-until e for com pairs ===")
+
+repeat
+    local valorInterno = 10
+    print("Dentro do repeat:", valorInterno)
+until valorInterno >= 10
+
+-- FOR generico com pairs 
+local pessoa = { nome = "Erick", curso = "Computacao" }
+for chave, valor in pairs(pessoa) do
+    print(chave, valor)
+end
+
+print("\n=== Expressões x Comandos ===")
+
+-- Em Lua, blocos "do ... end", "if ... then ... end" e atribuicoes sao comandos
+-- e nao retornam valores diretamente
+-- local erro = (local x = 10) -- invalido em Lua
+-- local faixa = if 20 >= 18 then "Maior" else "Menor" end -- invalido em Lua
+
+local idade = 20
+local faixa
+if idade >= 18 then
+    faixa = "Maior de idade"
+else
+    faixa = "Menor de idade"
+end
+print(faixa)
+
+-- Lua nao possui comandos nativos como using, lock, checked ou throw;
+do
+    local recurso <close> = setmetatable({}, {
+        __close = function()
+            print("Recurso fechado com <close> ao fim do bloco")
+        end
+    })
+end

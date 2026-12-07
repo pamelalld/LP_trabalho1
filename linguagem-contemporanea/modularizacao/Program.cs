@@ -9,3 +9,6 @@ class Program{
         Console.WriteLine(Modulo.Subtrair(10, 5));
     }
 } 
+// Output: 
+// 15
+// 15

@@ -17,3 +17,8 @@ class Generic{
         Console.WriteLine(Maior("banana", "abacaxi"));
     }
 }
+
+// Output:
+// 10
+// 7.2
+// banana 

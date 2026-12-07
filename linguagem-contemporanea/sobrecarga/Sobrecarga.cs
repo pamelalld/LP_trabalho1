@@ -24,3 +24,8 @@ class Sobrecarga{
         Console.WriteLine(Calculadora.Somar(3.5, 2.5));
     }
 }
+
+// Output:
+// 15
+// 17
+// 6

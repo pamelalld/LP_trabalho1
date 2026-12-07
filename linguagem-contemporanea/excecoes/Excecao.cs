@@ -28,3 +28,7 @@ class Excecao{
         }
     }
 }
+
+// Output:
+// Erro: Não é possível dividir por zero
+// Operação finalizada.

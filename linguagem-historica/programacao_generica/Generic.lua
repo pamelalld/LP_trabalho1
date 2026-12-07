@@ -12,3 +12,8 @@ end
 print(maior(10, 5))
 print(maior(3.5, 7.2))
 print(maior("banana", "abacaxi"))
+
+-- Output:
+-- 10
+-- 7.2
+-- banana

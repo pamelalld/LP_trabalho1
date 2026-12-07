@@ -19,3 +19,6 @@ else
     -- Caso ocorra um erro, exibe a mensagem correspondente
     print("Erro:", resultado)
 end
+
+-- Output: 
+-- Erro: Não é possível dividir por zero

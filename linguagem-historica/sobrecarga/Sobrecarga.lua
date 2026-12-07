@@ -12,3 +12,8 @@ end
 print(somar(10, 5))
 print(somar(10, 5, 2))
 print(somar(10))
+
+-- Output:
+-- 15
+-- 17
+-- 10

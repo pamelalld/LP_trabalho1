@@ -22,3 +22,7 @@ end
 -- demonstra o polimorfismo por duck typing
 fazerSom(cachorro)
 fazerSom(gato)
+
+-- Output: 
+-- Au au!
+-- Miau!

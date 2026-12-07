@@ -195,6 +195,19 @@ dotnet run
 O .NET irá gerar novamente os arquivos necessários para a compilação.
 
 **Resultado esperado:** após a remoção dos arquivos gerados indevidamente e a limpeza do projeto, o comando `dotnet run` deve conseguir compilar e executar a aplicação normalmente.
+
+---
+
+## Uso de Inteligência Artificial
+
+Durante o desenvolvimento deste trabalho, foram utilizadas ferramentas de Inteligência Artificial exclusivamente para auxiliar nas seguintes atividades:
+
+- **Geração de código:** auxílio na criação dos exemplos e implementações nas linguagens Lua e C#.
+- **Criação do README:** auxílio na elaboração e organização deste arquivo, incluindo as instruções de compilação e execução dos programas.
+- **Revisão textual:** correção de erros ortográficos e gramaticais na documentação do trabalho, preservando o conteúdo e as ideias desenvolvidas pelo grupo.
+
+A Inteligência Artificial foi utilizada apenas como ferramenta de apoio nessas atividades, não sendo empregada para outras etapas do trabalho.
+
 ---
 
 ## Estrutura do Repositório e Conteúdo das Pastas
@@ -250,4 +263,3 @@ O .NET irá gerar novamente os arquivos necessários para a compilação.
     ├── encapsulamento/
     └── modularizacao/
 ```
-
